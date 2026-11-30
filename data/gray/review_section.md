@@ -29,3 +29,5 @@ Tick reports that are genuinely about a Russian influence operation. Approved re
   [Peace on Moscow’s terms: disinformation ahead of the Abu Dhabi talks](https://euvsdisinfo.eu/peace-on-moscows-terms-disinformation-ahead-of-the-abu-dhabi-talks/)
 - [ ] `r182c72c8f` **NewsGuard** (C) · 2026-11-20 · copycop  
   [Dougan’s Shift to China](https://www.newsguardrealitycheck.com/p/dougans-shift-to-china)
+- [ ] `r204761e4d` **NewsGuard** (C) · 2026-11-24 · copycop  
+  [The Ways and Means of a Russian Propagandist](https://www.newsguardrealitycheck.com/p/the-ways-and-means-of-a-russian-propagandist)
