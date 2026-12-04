@@ -1,6 +1,8 @@
 {
- "last_collect_utc": "2026-12-03T07:13:58+00:00",
- "added": 166,
- "errors": [],
- "error_count": 0
+ "last_collect_utc": "2026-12-04T07:56:59+00:00",
+ "added": 148,
+ "errors": [
+  "mfa_ru: https://mid.ru/ru/foreign_policy/news/: HTTPSConnectionPool(host='mid.ru', port=443): Max retries exceeded with url: /ru/foreign_policy/news/ (Caused by Connect"
+ ],
+ "error_count": 1
 }
