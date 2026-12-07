@@ -2,6 +2,18 @@
 
 Generated automatically each week. Figures are derived; see README for method and source tiers.
 
+## 2026-12-07
+
+- Russian-controlled territory shrank by 154 km² between 2026-11-28 and 2026-12-06, to 117,118 km² (19.4% of Ukraine). Source: DeepState geometry, independently measured here.
+- Contested or unconfirmed-status ground stands at 1,644 km² (-98 km² on the week).
+- The source logged 8 changes: 5 Russian advances or occupations, 3 Ukrainian recaptures or clearances, 0 other.
+- Ukraine's General Staff claims 16,441 Russian personnel losses this week, down from 16,702 the week before. This is a belligerent's figure, shown for trend only.
+- 7 hand-curated sections are past its review date and should be re-checked by an analyst.
+
+**Flags**
+
+- [review] The geometry and the source's own change log point in opposite directions this week. Treat the headline change with caution.
+
 ## 2026-11-30
 
 - Russian-controlled territory grew by 35 km² between 2026-11-22 and 2026-11-29, to 117,271 km² (19.43% of Ukraine). Source: DeepState geometry, independently measured here.
