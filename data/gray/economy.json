@@ -645,9 +645,18 @@
    "cbr_date": "2026-12-11",
    "key_rate": 14.0,
    "key_rate_date": "2026-12-10"
+  },
+  {
+   "date": "2026-12-11",
+   "USD": 82.7937,
+   "EUR": 89.8726,
+   "CNY": 12.3578,
+   "cbr_date": "2026-12-12",
+   "key_rate": 14.0,
+   "key_rate_date": "2026-12-11"
   }
  ],
  "source": "Central Bank of Russia",
  "errors": [],
- "updated_utc": "2026-12-10T21:08:07+00:00"
+ "updated_utc": "2026-12-11T22:13:04+00:00"
 }
