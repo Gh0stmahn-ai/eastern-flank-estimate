@@ -1,0 +1,176 @@
+{
+ "generated_utc": "2026-12-15T00:57:52+00:00",
+ "method_version": 1,
+ "sources": {
+  "territory": {
+   "name": "DeepStateMap.live",
+   "url": "https://deepstatemap.live/en",
+   "tier": "independent OSINT (Ukrainian project)",
+   "licence_note": "Derived statistics and a generalised trace only; the raw API feed is not republished. Textual entries reused with attribution and link, as the licence permits."
+  },
+  "losses_claim": {
+   "name": "Ukrainian General Staff, via russianwarship.rip mirror",
+   "url": "https://russianwarship.rip",
+   "tier": "belligerent claim"
+  }
+ },
+ "losses_claim": {
+  "as_of": "2026-12-14",
+  "tier": "belligerent claim",
+  "personnel_total": 1686822,
+  "personnel_week": 14038,
+  "personnel_prior_week": 16441,
+  "uav_week": 6669,
+  "artillery_week": 230,
+  "source_post": "https://www.facebook.com/GeneralStaff.ua/posts/pfbid0LPDtgLwyHyjhCGhEa7wim3XeMqjDt754bJWSfQZVkP4uYXWcVQnHS8WbQ6NqUJE2l"
+ },
+ "curated": [
+  {
+   "id": "sectors",
+   "label": "Front sector narratives (Kostiantynivka, Pokrovsk, Huliaipole, Orikhiv)",
+   "as_of": "2026-09-20",
+   "stale_after_days": 30,
+   "age_days": 86,
+   "status": "stale"
+  },
+  {
+   "id": "rate",
+   "label": "Rate-of-advance comparison (ISW, DeepState, Russian MoD claims)",
+   "as_of": "2026-09-08",
+   "stale_after_days": 30,
+   "age_days": 98,
+   "status": "stale"
+  },
+  {
+   "id": "casualties",
+   "label": "Military casualty estimates (CSIS, GCHQ, Mediazona, UALosses)",
+   "as_of": "2026-09-15",
+   "stale_after_days": 45,
+   "age_days": 91,
+   "status": "stale"
+  },
+  {
+   "id": "civilians",
+   "label": "UN civilian casualty and grid-strike data",
+   "as_of": "2026-06-29",
+   "stale_after_days": 75,
+   "age_days": 169,
+   "status": "stale"
+  },
+  {
+   "id": "deepstrike",
+   "label": "Ukrainian deep strike and refinery campaign (IEA)",
+   "as_of": "2026-09-08",
+   "stale_after_days": 30,
+   "age_days": 98,
+   "status": "stale"
+  },
+  {
+   "id": "talks",
+   "label": "Negotiations",
+   "as_of": "2026-09-12",
+   "stale_after_days": 21,
+   "age_days": 94,
+   "status": "stale"
+  },
+  {
+   "id": "flank",
+   "label": "Eastern flank incident record and NATO posture",
+   "as_of": "2026-09-20",
+   "stale_after_days": 30,
+   "age_days": 86,
+   "status": "stale"
+  }
+ ],
+ "summary": [
+  "Russian-controlled territory grew by 18 km² between 2026-12-06 and 2026-12-14, to 117,136 km² (19.41% of Ukraine). Source: DeepState geometry, independently measured here.",
+  "Contested or unconfirmed-status ground stands at 1,676 km² (+32 km² on the week).",
+  "The source logged 7 changes: 6 Russian advances or occupations, 1 Ukrainian recaptures or clearances, 0 other.",
+  "Ukraine's General Staff claims 14,038 Russian personnel losses this week, down from 16,441 the week before. This is a belligerent's figure, shown for trend only.",
+  "7 hand-curated sections are past its review date and should be re-checked by an analyst."
+ ],
+ "flags": [],
+ "territory": {
+  "as_of": "2026-12-14",
+  "compared_to": "2026-12-06",
+  "occupied_km2": 117136,
+  "occupied_prev_km2": 117118,
+  "delta_km2": 18,
+  "occupied_pct": 19.41,
+  "contested_km2": 1676,
+  "contested_delta_km2": 32,
+  "excluded_layers": {
+   "Transnistria": 1,
+   "Occupied Tskhinvali district": 1,
+   "East Prussia is temporarily occupied.": 1,
+   "Occupied Abkhazia.": 1,
+   "The temporarily occupied territory of Karelia.": 1,
+   "The temporarily occupied territory of the Republic of Ichker": 1,
+   "Liberated (dated layers)": 51,
+   "Snake Island": 1,
+   "Occupied Petsamo": 1,
+   "Occupied Salla": 1,
+   "occupied Estonia territories.": 1,
+   "Occupied Pechorsky district (Saaste Boot).": 1,
+   "Occupied Latvia territories.": 1,
+   "Occupied Southern Kuril islands.": 1
+  },
+  "changelog": [
+   {
+    "date": "2026-12-07",
+    "text": "The enemy has advanced in Kostiantynivka.",
+    "kind": "russian_gain",
+    "lang": "en",
+    "link": "https://deepstatemap.live/en#14/48.4934278/37.7102265"
+   },
+   {
+    "date": "2026-12-09",
+    "text": "The Ukrainian Armed Forces have regained control of the area near Filiya.",
+    "kind": "ukrainian_gain",
+    "lang": "en",
+    "link": "https://deepstatemap.live/en#14/48.0665035/36.7932157"
+   },
+   {
+    "date": "2026-12-10",
+    "text": "The enemy has occupied Bilytske and advanced near Svitle.",
+    "kind": "russian_gain",
+    "lang": "en",
+    "link": "https://deepstatemap.live/en#dl!city!dsm:l:6154"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "The enemy has advanced near Kozacha Lopan.",
+    "kind": "russian_gain",
+    "lang": "en",
+    "link": "https://deepstatemap.live/en#14/50.3312322/36.2113764"
+   },
+   {
+    "date": "2026-12-12",
+    "text": "The enemy has advanced in Kostiantynivka.",
+    "kind": "russian_gain",
+    "lang": "en",
+    "link": "https://deepstatemap.live/en#15/48.4944547/37.7102288"
+   },
+   {
+    "date": "2026-12-13",
+    "text": "The enemy has advanced near Kucheriv Yar.",
+    "kind": "russian_gain",
+    "lang": "en",
+    "link": "https://deepstatemap.live/en#14/48.4779775/37.2759140"
+   },
+   {
+    "date": "2026-12-14",
+    "text": "The enemy has advanced near Kucheriv Yar.",
+    "kind": "russian_gain",
+    "lang": "en",
+    "link": "https://deepstatemap.live/en#15/48.4863469/37.3130867"
+   }
+  ],
+  "changelog_counts": {
+   "russian_gain": 6,
+   "ukrainian_gain": 1,
+   "mixed": 0,
+   "other": 0
+  }
+ }
+}

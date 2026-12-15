@@ -97,9 +97,23 @@
    "spg": 1073,
    "aircraft": 209,
    "helicopters": 188
+  },
+  {
+   "date": "2026-12-15",
+   "total": 24365,
+   "destroyed": 19317,
+   "damaged": 1013,
+   "abandoned": 1193,
+   "captured": 2842,
+   "tanks": 4464,
+   "afv": 2436,
+   "ifv": 6508,
+   "spg": 1074,
+   "aircraft": 210,
+   "helicopters": 188
   }
  ],
  "source": "Oryx (visually confirmed losses)",
  "url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html",
- "updated_utc": "2026-11-23T17:42:27+00:00"
+ "updated_utc": "2026-12-15T00:59:36+00:00"
 }
