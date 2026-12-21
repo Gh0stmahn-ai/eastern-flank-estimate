@@ -96,5 +96,12 @@
   "occupied_km2": 117136,
   "delta_km2": 18,
   "contested_km2": 1676
+ },
+ {
+  "run": "2026-12-21",
+  "as_of": "2026-12-21",
+  "occupied_km2": 117058,
+  "delta_km2": -76,
+  "contested_km2": 1680
  }
 ]
