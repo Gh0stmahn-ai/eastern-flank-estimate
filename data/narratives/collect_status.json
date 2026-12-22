@@ -1,10 +1,9 @@
 {
- "last_collect_utc": "2026-12-22T13:57:55+00:00",
- "added": 105,
+ "last_collect_utc": "2026-12-22T23:03:37+00:00",
+ "added": 81,
  "errors": [
-  "mfa_ru item: https://mid.ru/ru/foreign_policy/news/2177642/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection",
-  "mfa_ru item: https://mid.ru/ru/foreign_policy/news/2177557/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection",
+  "mfa_ru item: https://mid.ru/ru/foreign_policy/news/2177796/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection",
   "mfa_ru item: https://mid.ru/ru/foreign_policy/news/2177507/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection"
  ],
- "error_count": 3
+ "error_count": 2
 }
