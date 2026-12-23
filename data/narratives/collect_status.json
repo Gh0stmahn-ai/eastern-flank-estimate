@@ -1,9 +1,6 @@
 {
- "last_collect_utc": "2026-12-22T23:03:37+00:00",
- "added": 81,
- "errors": [
-  "mfa_ru item: https://mid.ru/ru/foreign_policy/news/2177796/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection",
-  "mfa_ru item: https://mid.ru/ru/foreign_policy/news/2177507/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection"
- ],
- "error_count": 2
+ "last_collect_utc": "2026-12-23T05:58:20+00:00",
+ "added": 14,
+ "errors": [],
+ "error_count": 0
 }
