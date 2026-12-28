@@ -31,3 +31,9 @@ Tick reports that are genuinely about a Russian influence operation. Approved re
   [Dougan’s Shift to China](https://www.newsguardrealitycheck.com/p/dougans-shift-to-china)
 - [ ] `r204761e4d` **NewsGuard** (C) · 2026-11-24 · copycop  
   [The Ways and Means of a Russian Propagandist](https://www.newsguardrealitycheck.com/p/the-ways-and-means-of-a-russian-propagandist)
+- [ ] `ree7e658cb` **EUvsDisinfo** (B) · 2026-12-23  
+  [Russia says what? Top 10 pro-Kremlin disinformation narratives in the EUvsDisinfo database](https://euvsdisinfo.eu/russia-says-what-top-10-pro-kremlin-disinformation-narratives-in-the-euvsdisinfo-database/)
+- [ ] `rebe7fa5b3` **EUvsDisinfo** (B) · 2026-12-18 · doppelganger  
+  [EU sanctions against Kremlin’s FIMI](https://euvsdisinfo.eu/eu-sanctions-against-kremlins-fimi/)
+- [ ] `rf6628c7a6` **NewsGuard** (C) · 2026-12-24  
+  [Russia Fakes Zelensky’s Net Worth](https://www.newsguardrealitycheck.com/p/russia-fakes-zelenskys-net-worth)

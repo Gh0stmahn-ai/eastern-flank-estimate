@@ -134,5 +134,34 @@
   "ops": [
    "copycop"
   ]
+ },
+ {
+  "cid": "ree7e658cb",
+  "publisher": "EUvsDisinfo",
+  "grade": "B",
+  "date": "2026-12-23",
+  "title": "Russia says what? Top 10 pro-Kremlin disinformation narratives in the EUvsDisinfo database",
+  "link": "https://euvsdisinfo.eu/russia-says-what-top-10-pro-kremlin-disinformation-narratives-in-the-euvsdisinfo-database/",
+  "ops": []
+ },
+ {
+  "cid": "rebe7fa5b3",
+  "publisher": "EUvsDisinfo",
+  "grade": "B",
+  "date": "2026-12-18",
+  "title": "EU sanctions against Kremlin’s FIMI",
+  "link": "https://euvsdisinfo.eu/eu-sanctions-against-kremlins-fimi/",
+  "ops": [
+   "doppelganger"
+  ]
+ },
+ {
+  "cid": "rf6628c7a6",
+  "publisher": "NewsGuard",
+  "grade": "C",
+  "date": "2026-12-24",
+  "title": "Russia Fakes Zelensky’s Net Worth",
+  "link": "https://www.newsguardrealitycheck.com/p/russia-fakes-zelenskys-net-worth",
+  "ops": []
  }
 ]
